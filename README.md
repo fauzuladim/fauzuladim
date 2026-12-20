@@ -1,4 +1,4 @@
-## Hi there i`m Fauzul adim👋
+## Hi there i`m Fauzul adimm👋
 
 <!--
 **fauzuladim/fauzuladim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
